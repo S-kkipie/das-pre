@@ -182,7 +182,7 @@ export function ReportesView() {
             />
 
             <form
-                className="mb-6 grid items-start gap-4 rounded-lg border bg-card p-4 sm:grid-cols-2 lg:grid-cols-5"
+                className="mb-6 grid items-start gap-4 rounded-lg border bg-card p-4 @lg:grid-cols-2 @4xl:grid-cols-5"
                 onSubmit={(e) => {
                     e.preventDefault();
                     form.handleSubmit();
@@ -320,7 +320,7 @@ export function ReportesView() {
                 <>
                     <section
                         aria-label="Totales"
-                        className="mb-4 grid gap-4 sm:grid-cols-3"
+                        className="mb-4 grid gap-4 @lg:grid-cols-3"
                     >
                         <MetricCard
                             label="Total de ingresos"

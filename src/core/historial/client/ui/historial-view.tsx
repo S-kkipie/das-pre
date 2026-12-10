@@ -109,11 +109,12 @@ export function HistorialView() {
                     <Input
                         id="his-q"
                         type="search"
+                        className="h-10"
                         value={q}
                         onChange={(e) => setQ(e.target.value)}
                     />
                 </div>
-                <div className="w-44">
+                <div className="w-full @lg:w-44">
                     <FechaField
                         id="his-desde"
                         label="Desde"
@@ -123,7 +124,7 @@ export function HistorialView() {
                         showToday
                     />
                 </div>
-                <div className="w-44">
+                <div className="w-full @lg:w-44">
                     <FechaField
                         id="his-hasta"
                         label="Hasta"

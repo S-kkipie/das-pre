@@ -59,6 +59,7 @@ export function BitacoraPanel() {
                 <Input
                     id="bitacora-q"
                     type="search"
+                    className="h-10"
                     placeholder="Usuario, acción o detalle (Enter para buscar)"
                     value={texto}
                     onChange={(e) => {

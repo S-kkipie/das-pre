@@ -212,7 +212,7 @@ export function HabitacionesScreen() {
 
             <section
                 aria-label="Panel de disponibilidad"
-                className="mb-6 grid grid-cols-2 gap-3 lg:grid-cols-4"
+                className="mb-6 grid grid-cols-2 gap-3 @3xl:grid-cols-4"
             >
                 {tarjetas.map((t) => (
                     <Card key={t.label} className="py-4">
@@ -234,12 +234,13 @@ export function HabitacionesScreen() {
                     <Input
                         id="hab-buscar"
                         type="search"
+                        className="h-10"
                         placeholder="Buscar por número o tipo..."
                         value={q}
                         onChange={(e) => setQ(e.target.value)}
                     />
                 </div>
-                <div className="w-44">
+                <div className="w-full @lg:w-44">
                     <AppSelect
                         id="hab-f-estado"
                         label="Estado"
@@ -252,7 +253,7 @@ export function HabitacionesScreen() {
                         }))}
                     />
                 </div>
-                <div className="w-44">
+                <div className="w-full @lg:w-44">
                     <AppSelect
                         id="hab-f-tipo"
                         label="Tipo"

@@ -42,7 +42,7 @@ export function DataGrid<T extends { id: string }>({
     onPageChange?: (page: number) => void;
 }) {
     return (
-        <div className="overflow-hidden rounded-2xl border bg-card shadow-[var(--shadow-soft)]">
+        <div className="overflow-x-auto rounded-2xl border bg-card shadow-[var(--shadow-soft)]">
             <Table>
                 <TableHeader>
                     <TableRow>

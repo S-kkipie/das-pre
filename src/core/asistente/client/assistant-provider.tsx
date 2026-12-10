@@ -54,14 +54,42 @@ export function AssistantProvider({ children, enabled, usuario, rol }: Props) {
             <AssistantActions />
             {children}
             <CopilotSidebar
+                width={420}
                 agentId="default"
                 defaultOpen={false}
                 labels={{
                     modalHeaderTitle: "Asistente Luxor",
+                    modalHeaderCloseButtonLabel: "Cerrar",
+                    modalHeaderThreadsButtonLabel: "Conversaciones",
                     welcomeMessageText:
                         "Hola, soy el asistente del Hotel Luxor. Puedo consultar disponibilidad, reservas, pagos y reportes, y registrar operaciones con tu aprobación. ¿En qué te ayudo?",
-                    chatInputPlaceholder:
-                        "Ej.: ¿Qué habitaciones dobles hay libres del 12 al 14?",
+                    chatInputPlaceholder: "Pregunta algo…",
+                    chatDisclaimerText:
+                        "La IA puede equivocarse. Verifica la información importante.",
+                    chatToggleOpenLabel: "Abrir asistente",
+                    chatToggleCloseLabel: "Cerrar asistente",
+                    chatScrollToBottomLabel: "Ir al final",
+                    chatConnectingLabel: "Cargando conversación",
+                    reasoningMessageThinkingLabel: "Pensando…",
+                    sidebarLabel: "Asistente Luxor",
+                    chatInputToolbarSendButtonLabel: "Enviar mensaje",
+                    chatInputToolbarStopButtonLabel: "Detener",
+                    chatInputToolbarAddButtonLabel: "Adjuntar",
+                    chatInputToolbarToolsButtonLabel: "Herramientas",
+                    chatInputToolbarStartTranscribeButtonLabel: "Dictar",
+                    chatInputToolbarCancelTranscribeButtonLabel: "Cancelar",
+                    chatInputToolbarFinishTranscribeButtonLabel: "Terminar",
+                    assistantMessageToolbarCopyMessageLabel: "Copiar",
+                    assistantMessageToolbarCopyCodeLabel: "Copiar",
+                    assistantMessageToolbarCopyCodeCopiedLabel: "Copiado",
+                    assistantMessageToolbarThumbsUpLabel: "Buena respuesta",
+                    assistantMessageToolbarThumbsDownLabel: "Mala respuesta",
+                    assistantMessageToolbarReadAloudLabel: "Leer en voz alta",
+                    assistantMessageToolbarRegenerateLabel: "Regenerar",
+                    userMessageToolbarCopyMessageLabel: "Copiar",
+                    userMessageToolbarEditMessageLabel: "Editar",
+                    chatInputSlashMenuLabel: "Comandos",
+                    chatInputSlashMenuEmptyText: "Sin comandos",
                 }}
             />
         </CopilotKitProvider>

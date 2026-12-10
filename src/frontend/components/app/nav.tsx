@@ -51,15 +51,36 @@ export const GRUPOS = [
     },
 ] as const;
 
-export function AppNav() {
+export function AppNav({
+    compact = false,
+    onNavigate,
+}: {
+    /** Solo iconos (cuando el espacio es poco, p. ej. con el chat abierto). */
+    compact?: boolean;
+    onNavigate?: () => void;
+}) {
     const pathname = usePathname();
     return (
-        <nav className="flex flex-col gap-6 p-4" aria-label="Menú principal">
+        <nav
+            className={cn(
+                "flex flex-col",
+                compact ? "items-center gap-3 p-2" : "gap-6 p-4",
+            )}
+            aria-label="Menú principal"
+        >
             {GRUPOS.map((g) => (
-                <div key={g.titulo} className="flex flex-col gap-1">
-                    <span className="px-3 pb-1 font-semibold text-[10px] text-muted-foreground uppercase tracking-[0.14em]">
-                        {g.titulo}
-                    </span>
+                <div
+                    key={g.titulo}
+                    className={cn(
+                        "flex flex-col gap-1",
+                        compact && "items-center border-b pb-3 last:border-b-0",
+                    )}
+                >
+                    {!compact && (
+                        <span className="px-3 pb-1 font-semibold text-[10px] text-muted-foreground uppercase tracking-[0.14em]">
+                            {g.titulo}
+                        </span>
+                    )}
                     {g.items.map(({ href, label, icon: Icon }) => {
                         const active =
                             pathname === href ||
@@ -69,8 +90,14 @@ export function AppNav() {
                                 key={href}
                                 href={href}
                                 aria-current={active ? "page" : undefined}
+                                aria-label={compact ? label : undefined}
+                                title={compact ? label : undefined}
+                                onClick={onNavigate}
                                 className={cn(
-                                    "relative flex items-center gap-3 rounded-xl px-3 py-2.5 font-medium text-sm transition-colors",
+                                    "relative flex items-center gap-3 rounded-xl font-medium text-sm transition-colors",
+                                    compact
+                                        ? "size-11 justify-center"
+                                        : "px-3 py-2.5",
                                     active
                                         ? "text-primary-foreground"
                                         : "text-muted-foreground hover:bg-accent hover:text-foreground",
@@ -88,9 +115,11 @@ export function AppNav() {
                                     />
                                 )}
                                 <Icon className="relative size-4" />
-                                <span className="relative truncate">
-                                    {label}
-                                </span>
+                                {!compact && (
+                                    <span className="relative truncate">
+                                        {label}
+                                    </span>
+                                )}
                             </Link>
                         );
                     })}

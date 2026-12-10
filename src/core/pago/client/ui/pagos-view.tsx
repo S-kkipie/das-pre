@@ -148,11 +148,12 @@ export function PagosView() {
                     <Input
                         id="pag-q"
                         type="search"
+                        className="h-10"
                         value={q}
                         onChange={(e) => setQ(e.target.value)}
                     />
                 </div>
-                <div className="w-44">
+                <div className="w-full @lg:w-44">
                     <SelectField
                         id="pag-mod"
                         label="Modalidad"
@@ -170,7 +171,7 @@ export function PagosView() {
                         ]}
                     />
                 </div>
-                <div className="w-44">
+                <div className="w-full @lg:w-44">
                     <FechaField
                         id="pag-desde"
                         label="Desde"
@@ -180,7 +181,7 @@ export function PagosView() {
                         showToday
                     />
                 </div>
-                <div className="w-44">
+                <div className="w-full @lg:w-44">
                     <FechaField
                         id="pag-hasta"
                         label="Hasta"

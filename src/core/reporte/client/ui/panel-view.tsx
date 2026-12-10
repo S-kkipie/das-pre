@@ -94,7 +94,7 @@ export function PanelView() {
             />
             <section
                 aria-label="Indicadores"
-                className="grid items-start gap-4 sm:grid-cols-2 xl:grid-cols-4"
+                className="grid items-start gap-4 @lg:grid-cols-2 @4xl:grid-cols-4"
             >
                 <Stat
                     label="Ocupación"

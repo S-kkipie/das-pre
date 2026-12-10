@@ -484,3 +484,12 @@
         transform: scale(0.97);
     }
 }
+
+/* El chat de IA no usa la tipografía de títulos del sistema. */
+.copilotKitSidebar h1,
+.copilotKitSidebar h2 {
+    font-family: var(--font-sans);
+    font-size: 1.125rem;
+    font-weight: 600;
+    line-height: 1.45;
+}

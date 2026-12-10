@@ -141,6 +141,7 @@ export function HuespedesView() {
                     <Input
                         id="hue-q"
                         type="search"
+                        className="h-10"
                         value={q}
                         onChange={(e) => setQ(e.target.value)}
                         placeholder="Ej. Quispe o 12345678"

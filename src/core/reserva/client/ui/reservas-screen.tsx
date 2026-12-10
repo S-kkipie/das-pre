@@ -281,12 +281,13 @@ export function ReservasScreen() {
                     <Input
                         id="res-buscar"
                         type="search"
+                        className="h-10"
                         placeholder="Buscar por código, huésped o documento..."
                         value={q}
                         onChange={(e) => filtro(setQ)(e.target.value)}
                     />
                 </div>
-                <div className="w-44">
+                <div className="w-full @lg:w-44">
                     <AppSelect
                         id="res-f-estado"
                         label="Estado"
@@ -299,7 +300,7 @@ export function ReservasScreen() {
                         }))}
                     />
                 </div>
-                <div className="w-48">
+                <div className="w-full @lg:w-48">
                     <FechaPicker
                         id="res-f-desde"
                         label="Desde"
@@ -307,7 +308,7 @@ export function ReservasScreen() {
                         onChange={filtro(setDesde)}
                     />
                 </div>
-                <div className="w-48">
+                <div className="w-full @lg:w-48">
                     <FechaPicker
                         id="res-f-hasta"
                         label="Hasta"

@@ -337,7 +337,7 @@ export function EstadisticasView() {
 
             <section
                 aria-label="Indicadores del periodo"
-                className="mb-6 grid gap-4 sm:grid-cols-2 xl:grid-cols-4"
+                className="mb-6 grid gap-4 @lg:grid-cols-2 @4xl:grid-cols-4"
             >
                 <Kpi
                     label="Ocupación"
@@ -366,7 +366,7 @@ export function EstadisticasView() {
             {e && !e.sinDatos && (
                 <section
                     aria-label="Gráficos"
-                    className="mb-8 grid gap-4 lg:grid-cols-2"
+                    className="mb-8 grid gap-4 @3xl:grid-cols-2"
                 >
                     <OcupacionSemanal
                         periodo={periodo}
